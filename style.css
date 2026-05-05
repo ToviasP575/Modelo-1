@@ -1,2 +1,13 @@
-body { font-family: Arial; text-align: center; background: #fafafa; }
-header { padding: 50px; background: #2c3e50; color: white; }
+body {
+  font-family: Arial;
+  text-align: center;
+  background: #0f0f13;
+  color: #e0e0e0;
+}
+
+header {
+  padding: 50px;
+  background: #1a1a2e;
+  color: white;
+  border-bottom: 3px solid #e94560;
+}
