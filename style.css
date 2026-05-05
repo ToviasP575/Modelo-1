@@ -3,6 +3,7 @@ body {
   text-align: center;
   background: #0f0f13;
   color: #e0e0e0;
+  margin: 0;
 }
 
 header {
@@ -10,4 +11,35 @@ header {
   background: #1a1a2e;
   color: white;
   border-bottom: 3px solid #e94560;
+}
+
+header h1 {
+  color: #e94560;
+}
+
+section {
+  padding: 40px 20px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+h2 {
+  color: #f5a623;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #16213e;
+  border-left: 4px solid #e94560;
+  padding: 12px 20px;
+  margin-bottom: 10px;
+  text-align: left;
+}
+
+a {
+  color: #f5a623;
 }
