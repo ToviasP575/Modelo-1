@@ -43,3 +43,11 @@ li {
 a {
   color: #f5a623;
 }
+
+header img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid #e94560;
+  margin-bottom: 16px;
+}
